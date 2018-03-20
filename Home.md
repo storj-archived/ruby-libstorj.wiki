@@ -1,0 +1,1 @@
+### Please reference the [README](https://github.com/storj/ruby-libstorj) until additional documentation is produced.
